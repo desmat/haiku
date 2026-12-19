@@ -7,7 +7,7 @@ const openai = !isAiMock() && new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });
 
-const languageModel = "gpt-6-luna";
+const languageModel = "gpt-6.1-terra";
 
 const imageModel = "gpt-image-2.5-flare";
 
